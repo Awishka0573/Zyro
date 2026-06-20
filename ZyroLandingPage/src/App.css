@@ -1,0 +1,37 @@
+html {
+	scroll-behavior: smooth;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+.page-shell {
+	position: relative;
+	overflow: hidden;
+}
+
+.page-shell::before,
+.page-shell::after {
+	content: '';
+	position: absolute;
+	border-radius: 999px;
+	filter: blur(80px);
+	pointer-events: none;
+}
+
+.page-shell::before {
+	top: 4rem;
+	right: -8rem;
+	width: 22rem;
+	height: 22rem;
+	background: rgba(56, 189, 248, 0.18);
+}
+
+.page-shell::after {
+	left: -10rem;
+	bottom: 14rem;
+	width: 24rem;
+	height: 24rem;
+	background: rgba(250, 204, 21, 0.12);
+}
