@@ -1,3 +1,5 @@
+import { Button } from '@/components/ui/button'
+
 function Contact() {
 	return (
 		<section id="contact" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:px-8 lg:pb-28">
@@ -50,12 +52,12 @@ function Contact() {
 						/>
 					</label>
 
-					<button
+					<Button
 						type="submit"
-						className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-cyan-400 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-300"
+						className="mt-6 w-full rounded-full bg-cyan-400 text-slate-950 hover:bg-cyan-300 font-bold px-6 py-3 h-auto cursor-pointer"
 					>
 						Send message
-					</button>
+					</Button>
 				</form>
 			</div>
 		</section>

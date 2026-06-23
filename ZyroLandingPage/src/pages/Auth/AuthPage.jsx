@@ -1,4 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom'
+import { Button } from '@/components/ui/button'
 
 const socialButtons = [
 	{ label: 'Google' },
@@ -127,12 +128,12 @@ function AuthPage({ mode = 'login' }) {
 										</label>
 									)}
 
-									<button
+									<Button
 										type="submit"
-										className="mt-2 w-full rounded-lg bg-[#0a66c2] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#0856a3]"
+										className="mt-2 w-full rounded-lg bg-[#0a66c2] hover:bg-[#0856a3] px-4 py-3 h-auto text-sm font-semibold text-white cursor-pointer"
 									>
 										{primaryCta}
-									</button>
+									</Button>
 								</form>
 
 								<div className="my-6 flex items-center gap-4 text-xs uppercase tracking-[0.22em] text-slate-400">
@@ -143,16 +144,17 @@ function AuthPage({ mode = 'login' }) {
 
 								<div className="grid gap-3 sm:grid-cols-2">
 									{socialButtons.map((button) => (
-										<button
+										<Button
 											key={button.label}
 											type="button"
-											className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:border-slate-400 hover:bg-slate-50"
+											variant="outline"
+											className="inline-flex items-center justify-center gap-2 rounded-lg border-slate-300 bg-white hover:border-slate-400 hover:bg-slate-50 text-slate-700 px-4 py-2.5 h-auto cursor-pointer"
 										>
 											<span className="flex h-5 w-5 items-center justify-center rounded-full bg-slate-100 text-[10px] font-bold text-slate-700">
 												{button.label.slice(0, 1)}
 											</span>
 											{button.label}
-										</button>
+										</Button>
 									))}
 								</div>
 

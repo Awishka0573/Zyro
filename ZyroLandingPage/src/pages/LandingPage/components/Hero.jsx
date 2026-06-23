@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { Button } from '@/components/ui/button'
 
 const stats = [
 	{ value: '24/7', label: 'Operational support' },
@@ -25,18 +26,19 @@ function Hero() {
 					</p>
 
 					<div className="mt-6 flex flex-col gap-4 sm:flex-row">
-						<Link
-							to="/login"
-							className="inline-flex items-center justify-center rounded-full bg-cyan-400 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-300"
+						<Button
+							render={<Link to="/login" />}
+							className="rounded-full bg-cyan-400 text-slate-950 hover:bg-cyan-300 font-bold px-6 py-3 h-auto cursor-pointer"
 						>
 							Start a project
-						</Link>
-						<a
-							href="#about"
-							className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-bold text-white transition hover:border-white/30 hover:bg-white/10"
+						</Button>
+						<Button
+							render={<a href="#about" />}
+							variant="outline"
+							className="rounded-full border-white/15 bg-white/5 text-white hover:border-white/30 hover:bg-white/10 font-bold px-6 py-3 h-auto cursor-pointer"
 						>
 							Learn more
-						</a>
+						</Button>
 					</div>
 
 					<div className="mt-6 grid gap-3 sm:grid-cols-3">

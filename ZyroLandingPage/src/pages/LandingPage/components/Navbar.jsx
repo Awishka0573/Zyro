@@ -1,3 +1,5 @@
+import { Button } from '@/components/ui/button'
+
 const navItems = [
 	{ label: 'Home', href: '#home' },
 	{ label: 'About', href: '#about' },
@@ -34,12 +36,13 @@ function Navbar() {
 					))}
 				</nav>
 
-				<a
-					href="#contact"
-					className="rounded-full border border-cyan-400/30 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition hover:border-cyan-300/60 hover:bg-white/10"
+				<Button
+					render={<a href="#contact" />}
+					variant="outline"
+					className="rounded-full border-cyan-400/30 bg-white/5 text-white transition hover:border-cyan-300/60 hover:bg-white/10"
 				>
 					Let&apos;s talk
-				</a>
+				</Button>
 			</div>
 		</header>
 	)
